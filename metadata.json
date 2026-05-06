@@ -1,0 +1,6 @@
+{
+  "name": "CreteShop All-in-One",
+  "description": "An all-in-one e-commerce application for Crete, featuring local products, travel essentials, and artisanal goods.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
