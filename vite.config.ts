@@ -20,14 +20,16 @@ export default defineConfig(({mode}) => {
           theme_color: '#005696',
           icons: [
             {
-              src: 'https://ais-pre-vzbk26vybz7ijyiih7unxc-74455466621.europe-west2.run.app/favicon.ico',
-              sizes: '192x192',
-              type: 'image/png'
+              src: 'https://img.icons8.com/color/512/mediterranean-food.png',
+              sizes: '512x512',
+              type: 'image/png',
+              purpose: 'any'
             },
             {
-              src: 'https://ais-pre-vzbk26vybz7ijyiih7unxc-74455466621.europe-west2.run.app/favicon.ico',
-              sizes: '512x512',
-              type: 'image/png'
+              src: 'https://img.icons8.com/color/192/mediterranean-food.png',
+              sizes: '192x192',
+              type: 'image/png',
+              purpose: 'any'
             }
           ]
         }

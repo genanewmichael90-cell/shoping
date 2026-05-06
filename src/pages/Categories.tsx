@@ -3,14 +3,15 @@ import { CATEGORIES, PRODUCTS } from '../constants';
 import { ChevronRight, Search } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import * as Icons from 'lucide-react';
+import DownloadBanner from '../components/DownloadBanner';
 
 export default function Categories() {
   return (
     <div className="pb-24 min-h-screen bg-crete-sand">
       <Header />
       
-      <main className="px-4 py-4 flex flex-col gap-6">
-        <section>
+      <main className="flex flex-col gap-6 py-4">
+        <section className="px-4">
           <div className="relative mb-6">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
             <input 
@@ -45,7 +46,7 @@ export default function Categories() {
           </div>
         </section>
 
-        <section>
+        <section className="px-4">
           <h3 className="serif text-xl font-bold text-slate-900 mb-4 px-1">Curated Collections</h3>
           <div className="grid grid-cols-2 gap-4">
             <div className="relative h-48 rounded-[32px] overflow-hidden group shadow-md">
@@ -72,6 +73,8 @@ export default function Categories() {
             </div>
           </div>
         </section>
+
+        <DownloadBanner />
       </main>
     </div>
   );

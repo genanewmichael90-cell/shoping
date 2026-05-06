@@ -6,6 +6,7 @@ import { PRODUCTS } from '../constants';
 import { CategoryType } from '../types';
 import { Search, SlidersHorizontal } from 'lucide-react';
 import { motion } from 'motion/react';
+import DownloadBanner from '../components/DownloadBanner';
 
 export default function Home() {
   const [selectedCategory, setSelectedCategory] = useState<CategoryType | 'All'>('All');
@@ -101,6 +102,9 @@ export default function Home() {
             )}
           </div>
         </section>
+
+        {/* Download App Banner */}
+        <DownloadBanner />
       </main>
     </div>
   );

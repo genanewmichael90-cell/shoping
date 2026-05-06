@@ -1,8 +1,7 @@
-import { Settings, CreditCard, Package, Heart, LogOut, ChevronRight, HelpCircle, Share2, Download } from 'lucide-react';
-import { usePWA } from '../hooks/usePWA';
+import { Settings, CreditCard, Package, Heart, LogOut, ChevronRight, HelpCircle, Share2 } from 'lucide-react';
+import DownloadBanner from '../components/DownloadBanner';
 
 export default function Profile() {
-  const { canInstall, install } = usePWA();
   const menuItems = [
     { icon: Package, label: 'My Orders', color: 'text-blue-500' },
     { icon: Heart, label: 'Wishlist', color: 'text-pink-500' },
@@ -48,25 +47,11 @@ export default function Profile() {
         </div>
       </header>
 
-      <main className="px-4 py-8 flex flex-col gap-3">
-        {canInstall && (
-          <div className="px-2 mb-4">
-            <button 
-              onClick={install}
-              className="w-full p-4 bg-crete-blue text-white rounded-[24px] flex items-center gap-4 shadow-lg shadow-crete-blue/20 transition-transform active:scale-95"
-            >
-              <div className="h-10 w-10 bg-white/20 rounded-xl flex items-center justify-center">
-                <Download size={20} />
-              </div>
-              <div className="flex flex-col items-start">
-                <span className="font-bold text-sm">Download App</span>
-                <span className="text-[10px] opacity-80 uppercase tracking-wider font-bold">Install to your phone</span>
-              </div>
-            </button>
-          </div>
-        )}
+      <main className="py-8 flex flex-col gap-3">
+        <DownloadBanner />
 
-        <h3 className="font-bold text-slate-900 mb-2 px-2">Account Hub</h3>
+        <div className="px-4 flex flex-col gap-3">
+          <h3 className="font-bold text-slate-900 mb-2 px-2">Account Hub</h3>
         
         <div className="bg-white rounded-[32px] overflow-hidden shadow-sm border border-slate-50">
           {menuItems.map((item, idx) => (
@@ -85,10 +70,11 @@ export default function Profile() {
           ))}
         </div>
 
-        <button className="mt-4 w-full p-5 flex items-center justify-center gap-2 bg-red-50 text-red-500 font-bold rounded-[24px] transition-colors hover:bg-red-100">
-          <LogOut size={20} />
-          <span className="text-sm uppercase tracking-widest">Logout Account</span>
-        </button>
+          <button className="mt-4 w-full p-5 flex items-center justify-center gap-2 bg-red-50 text-red-500 font-bold rounded-[24px] transition-colors hover:bg-red-100">
+            <LogOut size={20} />
+            <span className="text-sm uppercase tracking-widest">Logout Account</span>
+          </button>
+        </div>
       </main>
     </div>
   );
